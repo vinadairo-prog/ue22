@@ -75,4 +75,4 @@ Um Ihr Programm zu testen, erstellen Sie eine `Main`-Klasse, welche die `main`-M
 
 Schreiben Sie eine Methode, welche mittels HashMap die Anzahl gleicher Wörter in einem String zählt und speichert. Testen Sie Ihr Programm!
 **Beispiel:** Java ist die aller, aller, aller beste Programmiersprache.
-Das Wort aller kommt 3 mal vor. Alle anderen Wörter 1 mal.
+Das Wort aller kommt 3 mal vor. Alle anderen Wörter 1 mal..
